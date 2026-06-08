@@ -1,0 +1,31 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment files
+.env
+.env.*
+config.php
+api_config.php
+*.key
+*.pem
+
+# Local/editor files
+.vscode/
+.idea/
+
+# Dependencies / temporary files
+vendor/
+node_modules/
+*.log
+
+# Uploaded user content
+assets/uploads/*
+!assets/uploads/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Database dumps with private data
+*.sql
+!database/schema-example.sql
+!database/demo-seed-example.sql
